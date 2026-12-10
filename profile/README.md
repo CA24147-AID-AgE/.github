@@ -1,4 +1,4 @@
-# CA24147-AID-AgE (Artificial Intelligence Driven Dental) 
+# CA24147 - Artificial Intelligence Driven Dental AgEstimation Network (AID-AgE)
 <img width="300" height="300" alt="IMG_5610" src="https://github.com/user-attachments/assets/1db9322a-3483-4c1a-966a-a577fc505407" />
 
 *About the project*

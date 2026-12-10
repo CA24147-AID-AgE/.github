@@ -1,5 +1,5 @@
-# CA24147-AID-AgE (Artificial Intelligence Driven Dental AgEstimation Network)
-<img width="200" height="200" alt="IMG_5610" src="https://github.com/user-attachments/assets/bb411cfb-f792-4f3e-a3be-aceefaa73699" />
+# CA24147-AID-AgE (Artificial Intelligence Driven Dental 
+<img width="300" height="200" alt="IMG_5610" src="https://github.com/user-attachments/assets/1db9322a-3483-4c1a-966a-a577fc505407" />
 
 *About the project*
 CA24147 – Artificial Intelligence Driven Dental AgEstimation Network (AID-AgE)
@@ -13,7 +13,7 @@ This project promises to revolutionize dental age estimation by integrating cutt
 
 **[OFFICIAL WEBPAGE](https://www.aidage.eu)**
 
-<img width="200" height="101" alt="PHOTO-2026-12-09-18-30-14" src="https://github.com/user-attachments/assets/151ff37a-73f9-4de2-95bc-5aca75b70745" />
+<img width="200" height="101" alt="PHOTO-2026-12-09-18-30-14" src="https://github.com/user-attachments/assets/54e559a3-440b-4f43-a0da-739e20931d1e" />
 
 TEAM
 - Chair - Prof. Roberto Cameriere
